@@ -23,3 +23,9 @@ logs_archive_20240816_100648.tar.gz
 You can learn more about the tar command [here](https://www.gnu.org/software/tar/manual/tar.html).
 
 If you are looking to build a more advanced version of this project, you can consider adding functionality to the tool like emailing the user updates on the archive, or sending the archive to a remote server or cloud storage.
+
+---
+## Our Process/What We Did
+1. Make file log-archive.sh and scripted logic that take directory as an argument, compress it using tar, and output it into target directory (default current directory or the second argument)
+2. Convert the bash script to binary using shc: shc -f ./log-archive.sh and move the generated file into /usr/local/bin
+3. Run from everywhere

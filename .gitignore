@@ -1,2 +1,5 @@
 archived_logs
 archive_log.txt
+*.log
+*.tar.gz
+*.sh.x.c
