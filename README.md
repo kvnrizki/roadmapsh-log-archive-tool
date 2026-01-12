@@ -1,9 +1,11 @@
 # roadmapsh-log-archive-tool
+Project requirement source: https://roadmap.sh/projects/log-archive-tool
+
 Build a tool to archive logs from the CLI with the date and time.
 
 In this project, you will build a tool to archive logs on a set schedule by compressing them and storing them in a new directory, this is especially useful for removing old logs and keeping the system clean while maintaining the logs in a compressed format for future reference. This project will help you practice your programming skills, including working with files and directories, and building a simple cli tool.
 
-The most common location for logs on a unix based system is /var/log.
+The most common location for logs on a Unix-based system is /var/log.
 
 ## Requirement
 The tool should run from the command line, accept the log directory as an argument, compress the logs, and store them in a new directory. The user should be able to:
@@ -28,4 +30,5 @@ If you are looking to build a more advanced version of this project, you can con
 ## Our Process/What We Did
 1. Make file log-archive.sh and scripted logic that take directory as an argument, compress it using tar, and output it into target directory (default current directory or the second argument)
 2. Convert the bash script to binary using shc: shc -f ./log-archive.sh and move the generated file into /usr/local/bin
+
 3. Run from everywhere
